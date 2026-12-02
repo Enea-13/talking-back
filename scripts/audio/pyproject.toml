@@ -2,7 +2,7 @@
 [project]
 name = "talking-back-audio"
 version = "0.0.0"
-requires-python = ">=3.10,<3.13"
+requires-python = ">=3.11,<3.13"
 dependencies = [
   "kokoro==0.9.4",
   "misaki[en]==0.9.4",
