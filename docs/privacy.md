@@ -1,12 +1,14 @@
 # Privacy policy
 
-*Effective 24 October 2026*
+*Effective 2 December 2026*
 
-Talking Back is a free app for iPhone, iPad and Android, made by Enea-13. This policy explains what the app does with your information. In short: nothing you do in the app leaves your device.
+Talking Back is a free app for iPhone, iPad and Android, and a web app, made by Enea-13. This policy explains what the app does with your information. In short: nothing you do in the iPhone, iPad or Android app leaves your device, and the web app only counts which pages are visited, without knowing who you are.
 
 ## What we collect
 
-Nothing. Talking Back has no accounts, analytics, advertising, tracking or crash reporting. Every entry and every Bible verse is built into the app, and the app makes no internet requests of its own.
+**The iPhone, iPad and Android apps: nothing.** They have no accounts, analytics, advertising, tracking or crash reporting. Every entry and every Bible verse is built into the app, and the app makes no internet requests of its own.
+
+**The web app** (talking-back.vercel.app, in a browser or added to your home screen) counts page visits with Vercel Web Analytics, so that we can see which parts of it are used. Each count records the page (such as a thought or a response), the site that linked to it, your approximate location (such as country and city), and your browser, operating system and type of device. It uses no cookies and records nothing that identifies you: visitors are told apart within a single day only, and can’t be followed from one day to the next or to other websites. What you type into search is never sent; a search is counted only as a search. The web app has no accounts, advertising or crash reporting either. Vercel describes the service in [its own privacy notes](https://vercel.com/docs/analytics/privacy-policy).
 
 ## What the app keeps on your device
 

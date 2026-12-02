@@ -71,6 +71,7 @@ It needs macOS (it encodes with `afconvert`), downloads the model (about 320 MB)
 
 - **Testing phase:** every page is sent with `X-Robots-Tag: noindex, nofollow`, so search engines leave the site alone. Delete that header rule from `vercel.json` when the app launches publicly.
 - **Feedback link:** set `VITE_FEEDBACK_URL` (an https form link) in the Vercel project's Environment Variables, then redeploy. The About page then shows a Feedback section. Builds without it, such as the store apps, leave it out.
+- **Analytics:** the web app counts page views with Vercel Web Analytics (`src/lib/analytics.ts`). Turn it on in the project's Analytics tab (Enable), then redeploy. A search counts as `/search` without its words, an unknown thought or entry id as `/t/unknown` or `/e/unknown`, and the store apps never load it. The Hobby plan includes 50,000 events a month and no custom events.
 - **Updates:** `sw.js` is never cached by the CDN, so testers pick up each new deploy when they reopen the app.
 - **Plan:** Vercel’s free Hobby plan covers personal, non-commercial projects (donation links are fine). Paid apps, in-app purchases or ads need Vercel Pro or another host.
 
