@@ -105,13 +105,15 @@ Known cosmetic issue: with the theme set to Light in About while the iPhone itse
 
 Both stores need a public privacy-policy URL. Apple also wants it reachable **inside the app** (guideline 5.1.1).
 
-- [x] The policy is [`docs/privacy.md`](privacy.md) (maker Enea-13, contact eneamalaj13@gmail.com, effective 22 October 2026).
+- [x] The policy is [`docs/privacy.md`](privacy.md) (maker Enea-13, contact eneamalaj13@gmail.com, effective 2 December 2026).
 - [x] In the app: About → "privacy policy" opens the Privacy screen (`#/privacy`), which shows that same file and works offline.
 - [x] Online: the public repository [Enea-13/talking-back-site](https://github.com/Enea-13/talking-back-site) (GitHub Pages) serves it at https://enea-13.github.io/talking-back-site/privacy, next to the Support page at https://enea-13.github.io/talking-back-site/.
 - [ ] Paste the privacy URL into App Store Connect (App Privacy) and Play Console (App content → Privacy policy), and the Support URL into App Store Connect.
 - [ ] Whenever the policy changes: edit `docs/privacy.md`, update the effective date, copy the file over `privacy.md` in the talking-back-site repository, and push both.
 
 ## 7. Privacy answers
+
+These answers cover the store apps only. The web app's page counts (Vercel Web Analytics, `src/lib/analytics.ts`) never run in them: `src/main.tsx` starts them only outside Capacitor.
 
 **App Store Connect → App Privacy**
 - [ ] "Do you or your third-party partners collect data from this app?" **No**. The label then reads **Data Not Collected**.
@@ -196,4 +198,4 @@ The native features are in `src/lib/native.ts` (share, haptics, status bar, spla
 - [ ] Bump the version: iOS **Version** and **Build** (Xcode → App target → General); Android `versionName` and `versionCode` in `android/app/build.gradle`. Build numbers and `versionCode` must go up with every upload.
 - [ ] `npm run sync`, then test section 3 on a real iPhone and a real Android phone.
 - [ ] If the icon changed: `npm run native-assets`.
-- [ ] Keep the privacy policy and the App Store and Play privacy answers true. Recheck them if you ever add analytics, crash reporting, accounts or any network request.
+- [ ] Keep the privacy policy and the App Store and Play privacy answers true. Recheck them if you ever add analytics, crash reporting, accounts or any network request to the store apps (the web app's page counts never run there; see section 7).
